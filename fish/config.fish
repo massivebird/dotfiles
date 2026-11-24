@@ -160,7 +160,7 @@ if status is-interactive
    abbr --add nor "sudo nixos-rebuild switch --flake ~/.config/nix#"
    if type -q nh
       abbr --add nor 'nh os switch --ask --update --accept-flake-config ~/.config/nix -H ray'
-      abbr --add ncg 'nh clean all --keep 3 --verbose --ask'
+      abbr --add ncg 'nh clean all --keep 2 --verbose --ask'
    else
       abbr --add nor 'sudo nixos-rebuild switch --flake ~/.config/nix#'
       abbr --add ncg 'sudo nix-collect-garbage --delete-old'
@@ -210,6 +210,11 @@ if status is-interactive
    abbr --add ytdt 'yt-dlp --embed-thumbnail --embed-subs -o "%(uploader)s - %(title)s (%(upload_date)s) [%(display_id)s]" -f 'bestvideo[ext=mp4][height<=1080]+bestaudio[ext=m4a]/mp4'' # "twitter mode"
 
    abbr --add dn --position=anywhere /dev/null
+
+   # Create a directory and cd into it.
+   function take -a dirName
+      mkdir $dirName && cd $dirName
+   end
 
    # prompt ##############################
 
