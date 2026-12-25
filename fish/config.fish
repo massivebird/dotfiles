@@ -156,7 +156,7 @@ if status is-interactive
    abbr --add nde 'nix develop'
    abbr --add nfu "nix flake update --commit-lock-file --flake ."
    abbr --add ninfo 'nix-shell -p nix-info --run "nix-info -m"'
-   abbr --add nlg 'nix-env --list-generations' 
+   abbr --add nlg --description="List generations" 'nh os info'
    abbr --add nor "sudo nixos-rebuild switch --flake ~/.config/nix#"
    if type -q nh
       abbr --add nor 'nh os switch --ask --update --accept-flake-config ~/.config/nix -H ray'
