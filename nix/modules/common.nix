@@ -166,20 +166,21 @@ in
     fonts = {
       enableDefaultPackages = true;
       packages = with pkgs; [ 
+        (my_pkg "dotmatrix")
         noto-fonts-cjk-sans # japanese chars
         nerd-fonts.jetbrains-mono
       ];
       fontconfig = {
         defaultFonts = {
-          serif = [ "Noto Sans Mono" "JetBrainsMono" ];
-          sansSerif = [ "Noto Sans Mono" "JetBrainsMono" ];
-          monospace = [ "JetBrainsMono" ];
+          serif = [ "Noto Sans Mono" "DotMatrix Code" ];
+          sansSerif = [ "Noto Sans Mono" "DotMatrix Code" ];
+          monospace = [ "DotMatrix Code" ];
         };
       };
     };
 
     # Maximum number of latest generations in the boot menu.
-    boot.loader.systemd-boot.configurationLimit = 10;
+    boot.loader.systemd-boot.configurationLimit = 4;
 
     nix = {
       # Nix package instance to use throughout the system.

@@ -15,7 +15,7 @@
       neovim
       nixd # Nix language server
       nodejs
-      php82Extensions.mysqlnd # PHP MySQL extension
+      # php83Extensions.mysqlnd # PHP MySQL extension
       tree-sitter # the executable
       typescript
       typescript-language-server

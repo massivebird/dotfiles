@@ -8,7 +8,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     arcsearch = {
-      url = "github:massivebird/arcsearch?tag=v0.2.12";
+      url = "github:massivebird/arcsearch";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     arcstat = {
@@ -41,6 +41,11 @@
     };
     telegraph = {
       url = "github:massivebird/telegraph";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    dotmatrix = { # cool font!
+      url = "github:Gissio/font_DotMatrix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

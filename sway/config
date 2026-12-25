@@ -140,8 +140,9 @@ client.focused          $c_0    $c_0    $c_2    $c_0       $c_0
 client.focused_inactive $c_1    $c_1    $c_2    $c_1       $c_1
 client.unfocused        $c_1    $c_1    $c_2    $c_0       $c_1
 
-## font ################################
+## fonts ###############################
 
+# Font used for title bars
 font pango:JetBrainsMono Nerd Font 8
 
 ## bar #################################
