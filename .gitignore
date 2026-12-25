@@ -20,6 +20,7 @@ btop/btop.conf
 btop/btop.log
 btop/themes
 cef_user_data
+chromium/
 coc
 configstore
 connections.db
@@ -45,6 +46,7 @@ gtk*
 gtk-3.0
 heaptrack_gui
 htop
+hypr/
 ibus
 jgit/
 kitty/*.conf
